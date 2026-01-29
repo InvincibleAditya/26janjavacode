@@ -4,7 +4,7 @@ public class helloworld {
         
         // Fact 1
         System.out.println("📅 FACT 1: India's Republic Day");
-        System.out.println("January 26 is celebrated as India's Republic Day, commemorating");
+        System.out.println("January 26 is celebrated as India's Republic Day 2026666, commemorating");
         System.out.println("the adoption of the Indian Constitution in 1950.\n");
         
         // Fact 2
